@@ -1,0 +1,75 @@
+{
+ "group": "TSC",
+ "description": "Hyperparameter search (Section II-F): subject-wise 4-fold CV over 9 TSC patients; the first 2 folds are averaged in each Optuna trial.",
+ "groups": {
+  "search": {
+   "test": [
+    "T06",
+    "T05",
+    "T09"
+   ],
+   "folds": [
+    {
+     "train": [
+      "T12",
+      "T07",
+      "T04",
+      "T11",
+      "T02",
+      "T03"
+     ],
+     "val": [
+      "T01",
+      "T08",
+      "T10"
+     ]
+    },
+    {
+     "train": [
+      "T01",
+      "T08",
+      "T10",
+      "T04",
+      "T11",
+      "T02",
+      "T03"
+     ],
+     "val": [
+      "T12",
+      "T07"
+     ]
+    },
+    {
+     "train": [
+      "T01",
+      "T08",
+      "T10",
+      "T12",
+      "T07",
+      "T02",
+      "T03"
+     ],
+     "val": [
+      "T04",
+      "T11"
+     ]
+    },
+    {
+     "train": [
+      "T01",
+      "T08",
+      "T10",
+      "T12",
+      "T07",
+      "T04",
+      "T11"
+     ],
+     "val": [
+      "T02",
+      "T03"
+     ]
+    }
+   ]
+  }
+ }
+}

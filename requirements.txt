@@ -1,0 +1,11 @@
+# Paper: Python 3.11, PyTorch 2.6.0, NVIDIA Tesla V100 (32 GB).
+# Demonstration with open data: Python 3.11 and the versions noted below, Apple M4 (macOS).
+torch>=2.5          # 2.15.0
+numpy>=1.26         # 2.4.6
+scipy>=1.11         # 1.17.1
+pandas>=2.0         # 3.1.2
+scikit-learn>=1.3   # 1.9.1
+mne>=1.6            # 1.13.2
+statsmodels>=0.14   # 0.15.0
+optuna>=3.6         # 5.1.0; only for model/optuna_search.py
+matplotlib>=3.8     # 3.11.2

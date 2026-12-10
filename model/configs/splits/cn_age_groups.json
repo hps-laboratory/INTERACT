@@ -1,0 +1,330 @@
+{
+ "group": "CN",
+ "description": "OpenNeuro ds006036, healthy controls. Age groups A and B: the youngest and the oldest 12 subjects. 3 random test subjects (seed 0); LOSO over the other 9.",
+ "groups": {
+  "A": {
+   "age_range": [
+    57,
+    66
+   ],
+   "members": [
+    "sub-037",
+    "sub-040",
+    "sub-038",
+    "sub-049",
+    "sub-058",
+    "sub-046",
+    "sub-061",
+    "sub-044",
+    "sub-056",
+    "sub-057",
+    "sub-048",
+    "sub-063"
+   ],
+   "test": [
+    "sub-037",
+    "sub-061",
+    "sub-063"
+   ],
+   "folds": [
+    {
+     "train": [
+      "sub-038",
+      "sub-049",
+      "sub-058",
+      "sub-046",
+      "sub-044",
+      "sub-056",
+      "sub-057",
+      "sub-048"
+     ],
+     "val": [
+      "sub-040"
+     ]
+    },
+    {
+     "train": [
+      "sub-040",
+      "sub-049",
+      "sub-058",
+      "sub-046",
+      "sub-044",
+      "sub-056",
+      "sub-057",
+      "sub-048"
+     ],
+     "val": [
+      "sub-038"
+     ]
+    },
+    {
+     "train": [
+      "sub-040",
+      "sub-038",
+      "sub-058",
+      "sub-046",
+      "sub-044",
+      "sub-056",
+      "sub-057",
+      "sub-048"
+     ],
+     "val": [
+      "sub-049"
+     ]
+    },
+    {
+     "train": [
+      "sub-040",
+      "sub-038",
+      "sub-049",
+      "sub-046",
+      "sub-044",
+      "sub-056",
+      "sub-057",
+      "sub-048"
+     ],
+     "val": [
+      "sub-058"
+     ]
+    },
+    {
+     "train": [
+      "sub-040",
+      "sub-038",
+      "sub-049",
+      "sub-058",
+      "sub-044",
+      "sub-056",
+      "sub-057",
+      "sub-048"
+     ],
+     "val": [
+      "sub-046"
+     ]
+    },
+    {
+     "train": [
+      "sub-040",
+      "sub-038",
+      "sub-049",
+      "sub-058",
+      "sub-046",
+      "sub-056",
+      "sub-057",
+      "sub-048"
+     ],
+     "val": [
+      "sub-044"
+     ]
+    },
+    {
+     "train": [
+      "sub-040",
+      "sub-038",
+      "sub-049",
+      "sub-058",
+      "sub-046",
+      "sub-044",
+      "sub-057",
+      "sub-048"
+     ],
+     "val": [
+      "sub-056"
+     ]
+    },
+    {
+     "train": [
+      "sub-040",
+      "sub-038",
+      "sub-049",
+      "sub-058",
+      "sub-046",
+      "sub-044",
+      "sub-056",
+      "sub-048"
+     ],
+     "val": [
+      "sub-057"
+     ]
+    },
+    {
+     "train": [
+      "sub-040",
+      "sub-038",
+      "sub-049",
+      "sub-058",
+      "sub-046",
+      "sub-044",
+      "sub-056",
+      "sub-057"
+     ],
+     "val": [
+      "sub-048"
+     ]
+    }
+   ]
+  },
+  "B": {
+   "age_range": [
+    70,
+    78
+   ],
+   "members": [
+    "sub-045",
+    "sub-047",
+    "sub-053",
+    "sub-060",
+    "sub-065",
+    "sub-043",
+    "sub-052",
+    "sub-042",
+    "sub-051",
+    "sub-041",
+    "sub-059",
+    "sub-054"
+   ],
+   "test": [
+    "sub-042",
+    "sub-051",
+    "sub-065"
+   ],
+   "folds": [
+    {
+     "train": [
+      "sub-047",
+      "sub-053",
+      "sub-060",
+      "sub-043",
+      "sub-052",
+      "sub-041",
+      "sub-059",
+      "sub-054"
+     ],
+     "val": [
+      "sub-045"
+     ]
+    },
+    {
+     "train": [
+      "sub-045",
+      "sub-053",
+      "sub-060",
+      "sub-043",
+      "sub-052",
+      "sub-041",
+      "sub-059",
+      "sub-054"
+     ],
+     "val": [
+      "sub-047"
+     ]
+    },
+    {
+     "train": [
+      "sub-045",
+      "sub-047",
+      "sub-060",
+      "sub-043",
+      "sub-052",
+      "sub-041",
+      "sub-059",
+      "sub-054"
+     ],
+     "val": [
+      "sub-053"
+     ]
+    },
+    {
+     "train": [
+      "sub-045",
+      "sub-047",
+      "sub-053",
+      "sub-043",
+      "sub-052",
+      "sub-041",
+      "sub-059",
+      "sub-054"
+     ],
+     "val": [
+      "sub-060"
+     ]
+    },
+    {
+     "train": [
+      "sub-045",
+      "sub-047",
+      "sub-053",
+      "sub-060",
+      "sub-052",
+      "sub-041",
+      "sub-059",
+      "sub-054"
+     ],
+     "val": [
+      "sub-043"
+     ]
+    },
+    {
+     "train": [
+      "sub-045",
+      "sub-047",
+      "sub-053",
+      "sub-060",
+      "sub-043",
+      "sub-041",
+      "sub-059",
+      "sub-054"
+     ],
+     "val": [
+      "sub-052"
+     ]
+    },
+    {
+     "train": [
+      "sub-045",
+      "sub-047",
+      "sub-053",
+      "sub-060",
+      "sub-043",
+      "sub-052",
+      "sub-059",
+      "sub-054"
+     ],
+     "val": [
+      "sub-041"
+     ]
+    },
+    {
+     "train": [
+      "sub-045",
+      "sub-047",
+      "sub-053",
+      "sub-060",
+      "sub-043",
+      "sub-052",
+      "sub-041",
+      "sub-054"
+     ],
+     "val": [
+      "sub-059"
+     ]
+    },
+    {
+     "train": [
+      "sub-045",
+      "sub-047",
+      "sub-053",
+      "sub-060",
+      "sub-043",
+      "sub-052",
+      "sub-041",
+      "sub-059"
+     ],
+     "val": [
+      "sub-054"
+     ]
+    }
+   ]
+  }
+ }
+}
