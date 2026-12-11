@@ -69,8 +69,8 @@ downloaded files, the preprocessed data, trained models, and evaluated folds are
 
 Run time on an Apple M4 (10 cores): download a few minutes, preprocessing about 10 min, training
 about 9 min per model on the GPU (`--device mps`; about 25 min on the CPU), evaluation about 1 min
-and ablation of source channel about 10 min per model (on the CPU). With `--parallel` on the GPU, the whole
-demonstration takes about 3–4 hours.
+and ablation of source channel about 10 min per model (on the CPU). With `--parallel` on the GPU, 
+the whole demonstration takes about 3–4 hours.
 
 The design follows that for the healthy controls in the paper (Section II-D2): the subjects are
 divided into age groups (A: the youngest 12 subjects, 57–66 years; B: the oldest 12 subjects,
